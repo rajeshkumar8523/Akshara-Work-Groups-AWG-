@@ -1,20 +1,7 @@
 {
-  "dependencies": {
-    "firebase": "^10.14.1",
-    "npm": "^10.9.0",
-    "serve": "^14.2.3"
-  },
-  "name": "aksshara",
+  "name": "akshara-work-groups",
   "version": "1.0.0",
-  "main": "index.js",
-  
-    "scripts": {
-      "build": "react-scripts build"
-    }
-  
-  ,
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "scripts": {
+    "build": "echo \"Static site - no build required\""
+  }
 }
