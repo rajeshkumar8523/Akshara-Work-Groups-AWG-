@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Terms & Conditions</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Optional: link to your CSS file -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #006171;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header img {
+            width: 100px;
+            border-radius: 50%;
+        }
+
+        nav {
+            background-color: #437375;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 5px;
+        }
+
+        nav a:hover {
+            color: #000000;
+        }
+
+        /* Dropdown container */
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+
+        /* Clickable link for dropdown */
+        .dropdown .dropdown-link {
+            cursor: pointer;
+            color: white;
+            padding: 5px 5px;
+            /* Padding remains the same */
+            font-weight: bold;
+            /* Bold text */
+            font-size: 16px;
+            /* Small font size for dropdown link */
+            text-decoration: none;
+        }
+
+        /* Hover effect on dropdown link */
+        .dropdown .dropdown-link:hover {
+            color: #000000;
+            /* Black on hover */
+        }
+
+        /* Dropdown content */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+
+            background-color: #006171;
+            /* Background color */
+            min-width: 200px;
+            border-radius: 12px;
+            /* Rounded corners */
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            /* Shadow for depth */
+            z-index: 1;
+            padding: 10px 0;
+        }
+
+        /* Links inside the dropdown */
+        .dropdown-content a {
+            float: none;
+            color: white;
+            padding: 10px 15px;
+            /* Adjusted padding */
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            font-size: 12px;
+            /* Small font size for dropdown links */
+            border-radius: 8px;
+            /* Rounded corners for links */
+        }
+
+        /* Hover effect on dropdown links */
+        .dropdown-content a:hover {
+            background-color: #437375;
+            /* Hover background */
+        }
+
+        /* Show dropdown content on hover */
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Style for the floating WhatsApp button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* Optional: Add a shadow */
+            cursor: pointer;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-button img {
+            width: 50%;
+            height: 50%;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #006171;
+        }
+
+        h3 {
+            color: #4CA6B9;
+        }
+
+        .section {
+            margin-top: 2%;
+            margin-bottom: 2%;
+            margin-left: 2%;
+            margin-right: 2%;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            /* Light background */
+            border-radius: 12px;
+            /* Rounded corners */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            /* Soft shadow */
+        }
+
+        footer {
+            background-color: #006171;
+            padding: 20px;
+            margin: 0;
+            text-align: center;
+            color: white;
+        }
+
+        /* Style for the scroll-up button */
+        #scrollUpButton {
+            position: fixed;
+            bottom: 150px;
+            right: 20px;
+            display: none;
+            width: 50px;
+            height: 50px;
+            background-color: #006171;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* Optional: Add a shadow */
+            cursor: pointer;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            transition: background-color 0.3s;
+        }
+
+        #scrollUpButton:hover {
+            background-color: #437375;
+        }
+
+        @media only screen and (max-width: 768px) {
+            header {
+                background-color: #006171;
+                color: white;
+                padding: 10px;
+                text-align: center;
+                font-size: 12px;
+            }
+
+            header img {
+                width: 70px;
+                border-radius: 50%;
+
+            }
+
+            nav {
+                background-color: #437375;
+                padding: 8px;
+                text-align: center;
+
+            }
+
+            nav a {
+                color: white;
+                margin: 0 1px;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 13px;
+                padding: 5px 5px;
+            }
+
+            nav a:hover {
+                color: #000000;
+            }
+
+            /* Dropdown container */
+            .dropdown {
+                display: inline-block;
+                position: relative;
+            }
+
+            /* Clickable link for dropdown */
+            .dropdown .dropdown-link {
+                cursor: pointer;
+                color: white;
+                padding: 5px 5px;
+                /* Padding remains the same */
+                font-weight: bold;
+                /* Bold text */
+                font-size: 13px;
+                /* Small font size for dropdown link */
+                text-decoration: none;
+            }
+
+            /* Hover effect on dropdown link */
+            .dropdown .dropdown-link:hover {
+                color: #000000;
+                /* Black on hover */
+            }
+
+            /* Dropdown content */
+            .dropdown-content {
+                display: none;
+                position: absolute;
+
+                background-color: #006171;
+                /* Background color */
+                min-width: 170px;
+                border-radius: 10px;
+                /* Rounded corners */
+                box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+                /* Shadow for depth */
+                z-index: 1;
+                padding: 5px 0;
+            }
+
+            /* Links inside the dropdown */
+            .dropdown-content a {
+                float: none;
+                color: white;
+                padding: 5px 10px;
+                /* Adjusted padding */
+                text-decoration: none;
+                display: block;
+                text-align: center;
+                font-size: 13px;
+                /* Small font size for dropdown links */
+                border-radius: 8px;
+                /* Rounded corners for links */
+            }
+
+            /* Hover effect on dropdown links */
+            .dropdown-content a:hover {
+                background-color: #437375;
+                /* Hover background */
+            }
+
+            /* Show dropdown content on hover */
+            .dropdown:hover .dropdown-content {
+                display: block;
+            }
+
+            /* Style for the floating WhatsApp button */
+            .whatsapp-button {
+                position: fixed;
+                bottom: 20px;
+                left: 10px;
+                width: 50px;
+                height: 50px;
+                background-color: #25D366;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                /* Optional: Add a shadow */
+                cursor: pointer;
+                z-index: 1000;
+                transition: transform 0.3s ease;
+            }
+
+            .whatsapp-button:hover {
+                transform: scale(1.1);
+            }
+
+            .whatsapp-button img {
+                width: 50%;
+                height: 50%;
+            }
+
+            footer {
+                background-color: #006171;
+                padding: 5px;
+                font-size: 10px;
+                text-align: center;
+                color: white;
+                width: auto;
+            }
+
+            #scrollUpButton {
+                position: fixed;
+                bottom: 80px;
+                right: 5px;
+                display: none;
+                width: 30px;
+                height: 30px;
+                background-color: #006171;
+                color: white;
+                border: none;
+                border-radius: 50%;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                /* Optional: Add a shadow */
+                cursor: pointer;
+                justify-content: center;
+                align-items: center;
+                font-size: 15px;
+                transition: background-color 0.3s;
+            }
+
+            #scrollUpButton:hover {
+                background-color: #437375;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <img src="./logo.jpeg" alt="Akshara Logo">
+
+         
+        <h1>AKSHARA WORK GROUPS</h1>
+        <p>Your trusted partner for comprehensive solutions</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <!-- Dropdown for Services -->
+        <div class="dropdown">
+            <a class="dropdown-link">Services</a>
+            <div class="dropdown-content">
+                <a href="biomass.html">Biomass Briquettes</a>
+                <a href="labor.html">Labor Management</a>
+                <a href="ambulance.html">Ambulance Service</a>
+
+            </div>
+        </div>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About us</a>
+    </nav>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/918096234645" target="_blank" class="whatsapp-button" title="Chat with us on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+    <div class="section">
+        <h2>Terms and Conditions</h2>
+        <h3>1. Acceptance of Terms</h3>
+        <p>By accessing or using our website and services, you confirm that you accept these Terms and Conditions. If
+            you do not agree to these terms, please do not use our services.</p>
+
+        <h3>2. Services Offered</h3>
+        <ul>
+            <li><strong>Labor Management:</strong> We provide staffing solutions and labor management services tailored
+                to your needs.</li>
+            <li><strong>Ambulance Service:</strong> Our ambulance service is available for emergency and non-emergency
+                medical transportation.</li>
+            <li><strong>Biomass Briquettes:</strong> We offer eco-friendly biomass briquettes for energy needs.</li>
+        </ul>
+
+        <h3>3. User Responsibilities</h3>
+        <p>You agree to:</p>
+        <ul>
+            <li>Provide accurate and complete information when using our services.</li>
+            <li>Use our services only for lawful purposes.</li>
+            <li>Not engage in any activity that may harm or disrupt our website or services.</li>
+        </ul>
+
+        <h3>4. Payment Terms</h3>
+        <p>Payment for services must be made in full prior to service delivery unless otherwise agreed upon. All prices
+            are subject to change without notice.</p>
+
+        <h3>5. Limitation of Liability</h3>
+        <p>Aksshara Work Groups shall not be liable for any direct, indirect, incidental, or consequential damages
+            arising from the use or inability to use our services. This includes, but is not limited to, damages for
+            loss of profits, data, or other intangible losses.</p>
+
+        <h3>6. Indemnification</h3>
+        <p>You agree to indemnify and hold Aksshara Work Groups harmless from any claims, losses, liabilities, damages,
+            or expenses arising from your use of our services or violation of these terms.</p>
+
+        <h3>7. Changes to Terms</h3>
+        <p>We reserve the right to modify these Terms and Conditions at any time. Changes will be effective upon posting
+            on our website. Continued use of our services after changes are posted constitutes your acceptance of the
+            new terms.</p>
+
+        <h3>8. Governing Law</h3>
+        <p>These Terms and Conditions shall be governed by and construed in accordance with the laws of [Your
+            Country/State]. Any disputes arising under or in connection with these terms shall be subject to the
+            exclusive jurisdiction of the courts of [Your Country/State].</p>
+    </div>
+    <footer>
+        <p>&copy; 2024 Aksshara Work Groups. All Rights Reserved.</p>
+        <p style="color: white;">Powered by <a
+                href="https://www.instagram.com/vspaze_technologies?igsh=MWR3cnBpOGdpYnRyeA==" target="_blank"
+                style="color: white; text-decoration: none;">vspaze technologies</a></p>
+
+    </footer>
+    <!-- Scroll-Up Button -->
+    <button id="scrollUpButton" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script>
+        // Get the button
+        const scrollUpButton = document.getElementById('scrollUpButton');
+
+        // Show the button when scrolling down 100px from the top
+        window.onscroll = function () {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                scrollUpButton.style.display = 'flex';
+            } else {
+                scrollUpButton.style.display = 'none';
+            }
+        };
+
+        // Slow scroll to the top when the button is clicked
+        scrollUpButton.onclick = function () {
+            const scrollToTop = () => {
+                const position = document.documentElement.scrollTop || document.body.scrollTop;
+                if (position > 0) {
+                    window.scrollBy(0, -20); // Adjust this value to control the scrolling speed
+                    requestAnimationFrame(scrollToTop);
+                }
+            };
+            scrollToTop();
+        };
+    </script>
+</body>
+</body>
+
+</html>
